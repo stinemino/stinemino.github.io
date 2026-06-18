@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joodse Tradities & Feesten</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #e67e22;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            background-color: #f8f5f0;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary), #34495e);
+            color: white;
+            padding: 2.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        
+        h1 { font-size: 2.8rem; margin-bottom: 0.5rem; }
+        .subtitle { font-size: 1.3rem; opacity: 0.9; }
+        
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .nav-container { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+        
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            list-style: none;
+            padding: 0.8rem 0;
+            gap: 8px;
+        }
+        
+        .nav-links a {
+            display: block;
+            padding: 10px 18px;
+            color: var(--primary);
+            text-decoration: none;
+            border-radius: 25px;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+        
+        .nav-links a:hover,
+        .nav-links a.active {
+            background: var(--accent);
+            color: white;
+        }
+        
+        .main-container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: flex;
+            gap: 2rem;
+        }
+        
+        .sidebar {
+            width: 260px;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+        
+        .content {
+            flex: 1;
+            background: white;
+            padding: 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+        
+        .chapter { display: none; }
+        .chapter.active { display: block; }
+        
+        .chapter h2 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 3px solid var(--accent);
+        }
+        
+        .sources {
+            margin-top: 4rem;
+            padding: 2rem;
+            background: #f9f9f9;
+            border-radius: 8px;
+            border-left: 5px solid var(--accent);
+        }
+        
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 4rem;
+        }
+        
+        @media (max-width: 900px) {
+            .main-container { flex-direction: column; }
+            .sidebar { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Joodse Tradities &amp; Feesten</h1>
+        <p class="subtitle">Een overzicht van belangrijke gebruiken, rituelen en feestdagen</p>
+    </header>
+    
+    <nav>
+        <div class="nav-container">
+            <ul class="nav-links" id="top-nav"></ul>
+        </div>
+    </nav>
+    
+    <div class="main-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h3>Inhoudsopgave</h3>
+            <ul id="sidebar-list" style="list-style: none; line-height: 2.1;"></ul>
+        </div>
+        
+        <!-- Content -->
+        <div class="content">
+            
+            <div id="h1" class="chapter active">
+                <h2>Hoofdstuk 1 — Zwangerschap en geboorte</h2>
+                <p>Voor joden is een zwangerschap een heel bijzondere periode. Het krijgen van een kind wordt gezien als een grote zegen van God en als iets waar veel dankbaarheid voor wordt gevoeld. Daarom besteden joodse families veel aandacht aan de gezondheid en het welzijn van de moeder en de baby. Volgens de joodse regels is de gezondheid van de moeder zelfs het belangrijkst. Als een zwangere vrouw bijvoorbeeld moet vasten tijdens een religieuze feestdag, maar dit niet goed is voor haar of de baby, hoeft zij dat niet te doen. Het beschermen van leven staat namelijk centraal binnen het jodendom.</p>
+                <p>Tijdens de zwangerschap hebben sommige joodse families bepaalde tradities. Zo kiezen sommige ouders ervoor om de zwangerschap pas na ongeveer drie maanden bekend te maken. Ook zijn er families die nog geen babyspullen kopen voordat het kind geboren is, terwijl andere gezinnen dat juist wel doen.</p>
+                <p>Veel joden bidden tijdens de zwangerschap voor een gezonde baby en een veilige bevalling. Na de geboorte vindt bij een jongen meestal op de achtste dag een besnijdenis plaats. Bij een meisje wordt vaak in de synagoge een naamgevingsceremonie gehouden.</p>
+            </div>
+
+            <div id="h2" class="chapter">
+                <h2>Hoofdstuk 2 — Koosjer eten</h2>
+                <p>Koosjer eten is eten dat volgens de joodse voedingsregels, ook wel kasjroet genoemd, gegeten mag worden. Deze regels staan in de Thora en zijn voor veel joden een belangrijk onderdeel van hun geloof en dagelijks leven.</p>
+                <p>Niet alle dieren mogen gegeten worden. Rundvlees, kip en schapenvlees zijn toegestaan, maar varkensvlees niet. Zeevruchten zoals garnalen, kreeft en mosselen zijn niet koosjer. Vissen moeten vinnen en schubben hebben.</p>
+                <p>Vlees en melk mogen niet samen gegeten worden. Veel joodse gezinnen hebben daarom aparte keukenspullen voor vlees en zuivel. Op verpakkingen staat soms een koosjer keurmerk.</p>
+            </div>
+
+            <div id="h3" class="chapter">
+                <h2>Hoofdstuk 3 — Rituelen rondom de dood</h2>
+                <p>Binnen het jodendom worden overledenen met groot respect behandeld. Een begrafenis vindt meestal zo snel mogelijk plaats, vaak binnen 24 uur. Het lichaam wordt ritueel gewassen en in eenvoudige witte kleding en een simpele houten kist gelegd.</p>
+                <p>Belangrijke gebeden zoals het Kaddisj worden uitgesproken. Na de begrafenis volgt de sjiwa, een rouwperiode van zeven dagen waarin de nabestaanden thuis blijven en bezoek ontvangen.</p>
+            </div>
+
+            <div id="h4" class="chapter">
+                <h2>Hoofdstuk 4 — Soekot (Loofhuttenfeest)</h2>
+                <p>Soekot is een feest van dankbaarheid en herinnert aan de veertig jaar in de woestijn. Joden bouwen een soeka (loofhut) en eten erin. Het feest duurt zeven of acht dagen.</p>
+                <p>Met de loelav en etrog worden speciale gebeden verricht. Soekot is een vrolijk feest van samenzijn en dankbaarheid voor de oogst.</p>
+            </div>
+
+            <div id="h5" class="chapter">
+                <h2>Hoofdstuk 5 — Chanoeka (Lichtfeest)</h2>
+                <p>Chanoeka herinnert aan het wonder van de olie in de tempel. Acht dagen lang wordt elke avond een extra kaars aangestoken op de chanoekia.</p>
+                <p>Er worden latkes en soefganiot gegeten en kinderen spelen met de dreidel. Het is een feest van licht, hoop en doorzettingsvermogen.</p>
+            </div>
+
+            <div id="h6" class="chapter">
+                <h2>Hoofdstuk 6 — Besnijdenis (Brit Milah)</h2>
+                <p>De besnijdenis vindt meestal op de achtste dag na de geboorte van een jongen plaats. Dit ritueel symboliseert het verbond tussen God en het joodse volk.</p>
+                <p>De ceremonie wordt uitgevoerd door een moheel en het kind krijgt dan vaak zijn Hebreeuwse naam.</p>
+            </div>
+
+            <div id="h7" class="chapter">
+                <h2>Hoofdstuk 7 — Sjabbat</h2>
+                <p>De sjabbat is de wekelijkse rustdag van vrijdagavond tot zaterdagavond. Kaarsen worden aangestoken, kiddush over wijn en brood gezegd en er wordt gerust en met familie tijd doorgebracht.</p>
+                <p>Werken, reizen en elektronica worden zoveel mogelijk vermeden.</p>
+            </div>
+
+            <div id="h8" class="chapter">
+                <h2>Hoofdstuk 8 — Jom Hasjoa</h2>
+                <p>Jom Hasjoa is de herdenkingsdag voor de zes miljoen joden die tijdens de Holocaust zijn vermoord. In Israël klinkt een twee minuten durende sirene.</p>
+            </div>
+
+            <div id="h9" class="chapter">
+                <h2>Hoofdstuk 9 — Sjavoeot</h2>
+                <p>Sjavoeot wordt zeven weken na Pesach gevierd en herdenkt de gave van de Tora op de berg Sinaï. Er worden zuivelgerechten gegeten en de hele nacht Tora bestudeerd.</p>
+            </div>
+
+            <div id="h10" class="chapter">
+                <h2>Hoofdstuk 10 — Rosj Hasjana</h2>
+                <p>Rosj Hasjana is het joodse nieuwjaar. Met het blazen op de sjofar en het eten van appels met honing begint een periode van bezinning en vergeving.</p>
+            </div>
+
+            <div id="h11" class="chapter">
+                <h2>Hoofdstuk 11 — Poerim</h2>
+                <p>Poerim herdenkt de redding van de joden in het Perzische rijk dankzij Ester en Mordechai. Mensen verkleden zich, geven cadeautjes en eten hamantasjen.</p>
+            </div>
+
+            <!-- Bronvermelding -->
+            <div class="sources">
+                <h3>Bronnen</h3>
+                <p>De informatie op deze website is samengesteld op basis van de volgende Wikipedia-artikelen:</p>
+                <ul>
+                    <li><a href="https://nl.wikipedia.org/wiki/Jodendom" target="_blank">Jodendom</a></li>
+                    <li><a href="https://nl.wikipedia.org/wiki/Joodse_feestdagen" target="_blank">Joodse feestdagen</a></li>
+                    <li><a href="https://nl.wikipedia.org/wiki/Sjabbat" target="_blank">Sjabbat</a></li>
+                    <li><a href="https://nl.wikipedia.org/wiki/Chanoeka" target="_blank">Chanoeka</a></li>
+                    <li><a href="https://nl.wikipedia.org/wiki/Soekot" target="_blank">Soekot</a></li>
+                    <li><a href="https://nl.wikipedia.org/wiki/Rosj_Hasjana" target="_blank">Rosj Hasjana</a></li>
+                    <li><a href="https://nl.wikipedia.org/wiki/Poerim" target="_blank">Poerim</a></li>
+                    <li><a href="https://nl.wikipedia.org/wiki/Sjavoeot" target="_blank">Sjavoeot</a></li>
+                    <li><a href="https://nl.wikipedia.org/wiki/Brit_milah" target="_blank">Brit milah</a></li>
+                    <li><a href="https://nl.wikipedia.org/wiki/Jom_Hasjoa" target="_blank">Jom Hasjoa</a></li>
+                    <li><a href="https://nl.wikipedia.org/wiki/Kasjroet" target="_blank">Kasjroet (koosjer eten)</a></li>
+                </ul>
+                <p><small>Laatst geraadpleegd: juni 2026. Deze website is informatief en niet bedoeld als religieuze autoriteit. Voor persoonlijke of religieuze vragen wordt aangeraden contact op te nemen met een rabbijn of joodse gemeenschap.</small></p>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 — Overzicht van Joodse tradities en feestdagen</p>
+        <p>Informatieve website — Niet-officieel</p>
+    </footer>
+
+    <script>
+        const chapters = [
+            {id: "h1", title: "Hoofdstuk 1 — Zwangerschap"},
+            {id: "h2", title: "Hoofdstuk 2 — Koosjer eten"},
+            {id: "h3", title: "Hoofdstuk 3 — Dood & rouw"},
+            {id: "h4", title: "Hoofdstuk 4 — Soekot"},
+            {id: "h5", title: "Hoofdstuk 5 — Chanoeka"},
+            {id: "h6", title: "Hoofdstuk 6 — Besnijdenis"},
+            {id: "h7", title: "Hoofdstuk 7 — Sjabbat"},
+            {id: "h8", title: "Hoofdstuk 8 — Jom Hasjoa"},
+            {id: "h9", title: "Hoofdstuk 9 — Sjavoeot"},
+            {id: "h10", title: "Hoofdstuk 10 — Rosj Hasjana"},
+            {id: "h11", title: "Hoofdstuk 11 — Poerim"}
+        ];
+
+        function generateNav() {
+            const topNav = document.getElementById('top-nav');
+            const sidebarList = document.getElementById('sidebar-list');
+            
+            chapters.forEach(ch => {
+                // Top nav
+                const li = document.createElement('li');
+                const a = document.createElement('a');
+                a.href = `#${ch.id}`;
+                a.textContent = ch.title.split('—')[0].trim();
+                a.onclick = (e) => { e.preventDefault(); showChapter(ch.id); };
+                li.appendChild(a);
+                topNav.appendChild(li);
+                
+                // Sidebar
+                const sLi = document.createElement('li');
+                const sA = document.createElement('a');
+                sA.href = `#${ch.id}`;
+                sA.textContent = ch.title;
+                sA.style.cursor = 'pointer';
+                sA.onclick = (e) => { e.preventDefault(); showChapter(ch.id); };
+                sLi.appendChild(sA);
+                sidebarList.appendChild(sLi);
+            });
+        }
+
+        function showChapter(id) {
+            document.querySelectorAll('.chapter').forEach(ch => ch.classList.remove('active'));
+            document.getElementById(id).classList.add('active');
+        }
+
+        window.onload = function() {
+            generateNav();
+            if (window.location.hash) {
+                const id = window.location.hash.substring(1);
+                if (document.getElementById(id)) showChapter(id);
+            }
+        };
+    </script>
+</body>
+</html>
